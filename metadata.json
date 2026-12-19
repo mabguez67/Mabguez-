@@ -1,0 +1,6 @@
+{
+  "name": "Le Roi de l'IPTV",
+  "description": "Lecteur IPTV élégant avec import M3U par fichier, lien URL ou copier-coller, favoris et lecteur vidéo plein écran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
